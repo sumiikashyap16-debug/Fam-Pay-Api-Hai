@@ -8,7 +8,7 @@ from datetime import datetime, timedelta
 
 # ========== CONFIG ==========
 GMAIL_USER = "sumiikashyap16@gmail.com"
-GMAIL_PASS = "bpdzykskkrhnizne"   # Tera naya App Password (bina space)
+GMAIL_PASS = "sibvtiitwbqxyzml"   # Tera naya App Password (bina space)
 API_KEY = "FAMAPI"
 # ============================
 
